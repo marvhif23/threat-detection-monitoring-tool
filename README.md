@@ -1,4 +1,6 @@
-# Threat Detection & Monitoring Tool
+# ThreatWatch247 — Threat Detection & Monitoring Platform
+
+**Web Application + AI + Automation — Threat Monitoring, Incident Tracking & User Reporting Platform**
 
 A web-based threat monitoring and incident management platform designed to help users document, monitor, and manage potential threats from both online and offline sources.
 
